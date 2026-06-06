@@ -66,5 +66,5 @@ Exemples de questions :
 ## 👨‍💻 Auteur
 
 **Yessine Allani** — Étudiant en Data Engineering
-- LinkedIn : [yessineallani](https://linkedin.com/in/yessineallani)
+- LinkedIn : [yessineallani](www.linkedin.com/in/mohamed-yessine-allani-5aba222ab)
 - GitHub : [yessineallani](https://github.com/yessineallani)
