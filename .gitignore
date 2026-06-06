@@ -1,0 +1,4 @@
+.env
+projet.env
+__pycache__/
+*.pyc
